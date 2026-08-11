@@ -1,0 +1,42 @@
+SITE MAP – STUDENT HUB PORTAL
+
+Student Hub Portal
+│
+├── Login
+│   │
+│   └── Register
+│       └── Create New Account
+│
+└── Dashboard
+    │
+    ├── Profile
+    │   ├── Personal Details
+    │   ├── Academic Details
+    │   └── Contact Details
+    │
+    ├── Results
+    │   ├── Subject-wise Marks
+    │   ├── Grades
+    │   └── SGPA / CGPA
+    │
+    ├── Attendance
+    │   ├── Overall Attendance
+    │   └── Subject-wise Attendance
+    │
+    ├── Schedule
+    │   ├── Weekly Timetable
+    │   └── Day-wise Schedule
+    │
+    ├── About Us
+    │
+    ├── FAQs
+    │
+    └── Feedback
+        ├── Feedback Form
+        └── Submit Feedback
+
+Global Navigation:
+├── About Us
+├── FAQs
+├── Help
+└── Contact Us
