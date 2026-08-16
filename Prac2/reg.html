@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <h1 align="center">Register</h1>
+    <br>
+</head>
+
+<body>
+
+    <body bgcolor="aliceblue"></body>
+
+    <form action="login.html" method="get">
+
+        <fieldset>
+
+            <legend align="center">Register here</legend>
+
+            <table align="center" cellspacing="10" cellpadding="10">
+
+                <tr>
+                    <td>Name:</td>
+                    <td>
+                        <input type="name" id="name" name="name"
+                        palceholder="Enter your name" required/>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Username:</td>
+                    <td>
+                        <input type="email" id="email" name="email"
+                        palceholder="Enter email id" required/>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>New Password:</td>
+                    <td>
+                        <input type="text" id="password" name="password"
+                        palceholder="Enter new password" required/>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Mobile No:</td>
+                    <td>
+                        <input type="text" id="num" name="num"
+                        palceholder="Enter mobile number"
+                        pattern="[0-9]{10}" required/>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Birthdate:</td>
+                    <td>
+                        <input type="date" id="date" name="date" required/>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" id="gen" name="gen" required>
+                        female
+
+                        <input type="radio" id="gen" name="gen" required>
+                        male
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Select institute:</td>
+                    <td>
+                        <select id="select" name="select">
+                            <option value>Institute</option>
+                            <option value>CSPIT</option>
+                            <option value>Depstar</option>
+                            <option value>IIIM</option>
+                            <option value>CMPICA</option>
+                            <option value>PDPIAS</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <input type="submit" value="Register"
+                        id="register" name="register"
+                    </td>
+
+                    <td>
+                        <input type="reset" value="Clear"
+                        id="clear" name="clear"
+                    </td>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td>
+                        <a href="login.html">Back to login</a>
+                    </td>
+                </tr>
+
+            </table>
+
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
